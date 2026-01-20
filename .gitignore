@@ -1,0 +1,25 @@
+# Dependencies
+/vendor/
+
+# Storage (generated files)
+/storage/invoices/*
+/storage/temp/*
+!storage/invoices/.gitkeep
+!storage/temp/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

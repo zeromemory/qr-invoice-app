@@ -1,0 +1,28 @@
+{
+    "name": "qr-invoice-app/qr-invoice-app",
+    "description": "QR Code Scanning & Invoice Management Application",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "tecnickcom/tcpdf": "^6.6",
+        "phpmailer/phpmailer": "^6.8",
+        "phpoffice/phpspreadsheet": "^1.29"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "classes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@php -r \"if (!is_dir('storage/invoices')) { mkdir('storage/invoices', 0755, true); }\"",
+            "@php -r \"if (!is_dir('storage/temp')) { mkdir('storage/temp', 0755, true); }\""
+        ]
+    },
+    "minimum-stability": "stable"
+}
